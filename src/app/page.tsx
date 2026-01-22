@@ -10,7 +10,7 @@ const genreConfig: { genre: Genre; emoji: string; description: string; bgColor: 
   { genre: 'karnataka-history', emoji: '🏛️', description: 'ಹಂಪಿ, ಮೈಸೂರು ಮತ್ತು ನಮ್ಮ ನಾಡಿನ ಕಥೆಗಳು', bgColor: 'bg-orange-50' },
   { genre: 'historical-personalities', emoji: '👑', description: 'ಗಾಂಧಿ, ಬಸವಣ್ಣ, ಕುವೆಂಪು ಮುಂತಾದವರ ಜೀವನ', bgColor: 'bg-blue-50' },
   { genre: 'moral-stories', emoji: '🦁', description: 'ಮಕ್ಕಳಿಗೆ ನೀತಿ ಕಲಿಸುವ ಕಥೆಗಳು', bgColor: 'bg-green-50' },
-  { genre: 'world-stories', emoji: '🌍', description: 'ಚಾಪ್ಲಿನ್, ಸಿಂಡ್ರೆಲ್ಲಾ ಮತ್ತು ವಿಶ್ವದ ಕಥೆಗಳು', bgColor: 'bg-purple-50' },
+  { genre: 'world-stories', emoji: '🌍', description: 'ಸಿಂಡ್ರೆಲ್ಲಾ, ಪಿನೋಕಿಯೋ ಮತ್ತು ವಿಶ್ವದ ಕಥೆಗಳು', bgColor: 'bg-purple-50' },
   { genre: 'food-we-eat', emoji: '🍌', description: 'ಬಾಳೆ, ಮಾವು, ಆಲೂಗಡ್ಡೆ - ಆಹಾರದ ಇತಿಹಾಸ', bgColor: 'bg-amber-50' },
 ];
 

@@ -761,7 +761,7 @@ export const stories: Story[] = [
     id: 'charlie-chaplin',
     title: 'ಚಾರ್ಲಿ ಚಾಪ್ಲಿನ್',
     titleEnglish: 'Charlie Chaplin',
-    genre: 'world-stories',
+    genre: 'historical-personalities',
     level: 2,
     thumbnailUrl: '/images/chaplin.jpg',
     thumbnailEmoji: '🎬',
@@ -1518,7 +1518,7 @@ export const stories: Story[] = [
   },
   // Historical Personalities - New Stories
   {
-    id: 'kuvempu',
+    id: 'kuvempu-detailed',
     title: 'ಕುವೆಂಪು',
     titleEnglish: 'Kuvempu - The Rashtrakavi',
     genre: 'historical-personalities',
@@ -1536,7 +1536,7 @@ export const stories: Story[] = [
 
 ಮೈಸೂರು ವಿಶ್ವವಿದ್ಯಾಲಯದಲ್ಲಿ ಓದಿ, ಅಲ್ಲೇ ಪ್ರಾಧ್ಯಾಪಕರಾದರು. ನಂತರ ಉಪಕುಲಪತಿಯಾದರು. ಆದರೆ ಅವರ ನಿಜವಾದ ಪ್ರೀತಿ ಸಾಹಿತ್ಯ.
 
-"ಶ್ರೀ ರಾಮಾಯಣ ದರ್ಶನಂ" ಕುವೆಂಪು ಅವರ ಮಹಾಕಾವ್ಯ. ರಾಮಾಯಣವನ್ನು ಹೊಸ ದೃಷ್ಟಿಕೋನದಿಂದ ಬರೆದಿದ್ದಾರೆ. ಈ ಕೃತಿಗೆ 1955ರಲ್ಲಿ ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ಬಂತು - ಕನ್ನಡಕ್ಕೆ ಮೊದಲ ಜ್ಞಾನಪೀಠ!
+"ಶ್ರೀ ರಾಮಾಯಣ ದರ್ಶನಂ" ಕುವೆಂಪು ಅವರ ಮಹಾಕಾವ್ಯ. ರಾಮಾಯಣವನ್ನು ಹೊಸ ದೃಷ್ಟಿಕೋನದಿಂದ ಬರೆದಿದ್ದಾರೆ. ಈ ಕೃತಿಗೆ 1967ರಲ್ಲಿ ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ಬಂತು - ಕನ್ನಡಕ್ಕೆ ಮೊದಲ ಜ್ಞಾನಪೀಠ!
 
 "ಮಲೆಗಳಲ್ಲಿ ಮಧುಮಗಳು" ಅವರ ಪ್ರಸಿದ್ಧ ಕಾದಂಬರಿ. ಮಲೆನಾಡಿನ ಜನಜೀವನವನ್ನು ಸುಂದರವಾಗಿ ಚಿತ್ರಿಸಿದ್ದಾರೆ. ಇದು ಕನ್ನಡದ ಶ್ರೇಷ್ಠ ಕಾದಂಬರಿಗಳಲ್ಲಿ ಒಂದು.
 
@@ -1547,8 +1547,8 @@ export const stories: Story[] = [
 ಇಂದು ಕುಪ್ಪಳ್ಳಿಯಲ್ಲಿ "ಕವಿಶೈಲ" ಎಂಬ ಸ್ಮಾರಕವಿದೆ. ಪ್ರತಿ ವರ್ಷ ಡಿಸೆಂಬರ್‌ನಲ್ಲಿ "ಕುವೆಂಪು ಜಯಂತಿ" ಆಚರಿಸುತ್ತೇವೆ.`,
     questions: [
       {
-        id: 'kv-q1',
-        storyId: 'kuvempu',
+        id: 'kvd-q1',
+        storyId: 'kuvempu-detailed',
         type: 'multiple-choice',
         questionText: 'ಕುವೆಂಪು ಅವರ ಪೂರ್ಣ ಹೆಸರು ಏನು?',
         options: ['ಕುಪ್ಪಳ್ಳಿ ವೆಂಕಟಪ್ಪ ಪುಟ್ಟಪ್ಪ', 'ಕೃಷ್ಣ ವೆಂಕಟ ಪುಟ್ಟಪ್ಪ', 'ಕುಪ್ಪಳ್ಳಿ ವಿಶ್ವನಾಥ ಪುಟ್ಟಪ್ಪ', 'ಕುಮಾರ ವೆಂಕಟ ಪುಟ್ಟಪ್ಪ'],
@@ -1557,18 +1557,18 @@ export const stories: Story[] = [
         order: 1,
       },
       {
-        id: 'kv-q2',
-        storyId: 'kuvempu',
+        id: 'kvd-q2',
+        storyId: 'kuvempu-detailed',
         type: 'multiple-choice',
         questionText: 'ಕುವೆಂಪು ಅವರ ಯಾವ ಕೃತಿಗೆ ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ಬಂತು?',
         options: ['ಶ್ರೀ ರಾಮಾಯಣ ದರ್ಶನಂ', 'ಮಲೆಗಳಲ್ಲಿ ಮಧುಮಗಳು', 'ಕಾನೂರು ಹೆಗ್ಗಡತಿ', 'ಪಕ್ಷಿಕಾಶಿ'],
         correctAnswer: 'ಶ್ರೀ ರಾಮಾಯಣ ದರ್ಶನಂ',
-        explanation: '"ಶ್ರೀ ರಾಮಾಯಣ ದರ್ಶನಂ" ಕೃತಿಗೆ 1955ರಲ್ಲಿ ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ಬಂತು.',
+        explanation: '"ಶ್ರೀ ರಾಮಾಯಣ ದರ್ಶನಂ" ಕೃತಿಗೆ 1967ರಲ್ಲಿ ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ ಬಂತು.',
         order: 2,
       },
       {
-        id: 'kv-q3',
-        storyId: 'kuvempu',
+        id: 'kvd-q3',
+        storyId: 'kuvempu-detailed',
         type: 'true-false',
         questionText: 'ಕುವೆಂಪು ಅವರಿಗೆ "ರಾಷ್ಟ್ರಕವಿ" ಎಂಬ ಬಿರುದು 1988ರಲ್ಲಿ ನೀಡಲಾಯಿತು.',
         options: ['ಹೌದು', 'ಇಲ್ಲ'],
@@ -1695,7 +1695,7 @@ export const stories: Story[] = [
     ],
   },
   {
-    id: 'dr-rajkumar',
+    id: 'dr-rajkumar-intro',
     title: 'ಡಾ. ರಾಜ್‌ಕುಮಾರ್',
     titleEnglish: 'Dr. Rajkumar - The Legend',
     genre: 'historical-personalities',
@@ -1722,8 +1722,8 @@ export const stories: Story[] = [
 2006ರ ಏಪ್ರಿಲ್ 12ರಂದು ಅವರು ನಿಧನರಾದರು. ಆ ದಿನ ಕರ್ನಾಟಕವೇ ಮೌನವಾಯಿತು. ಲಕ್ಷಾಂತರ ಜನರು ಅಂತಿಮ ದರ್ಶನಕ್ಕೆ ಬಂದರು. ಅಣ್ಣಾವ್ರು ಎಂದೆಂದಿಗೂ ಕನ್ನಡಿಗರ ಹೃದಯದಲ್ಲಿ ಜೀವಂತ!`,
     questions: [
       {
-        id: 'rk-q1',
-        storyId: 'dr-rajkumar',
+        id: 'rki-q1',
+        storyId: 'dr-rajkumar-intro',
         type: 'multiple-choice',
         questionText: 'ಡಾ. ರಾಜ್‌ಕುಮಾರ್ ಅವರ ನಿಜವಾದ ಹೆಸರು ಏನು?',
         options: ['ಮುತ್ತುರಾಜ್', 'ಶಿವರಾಜ್', 'ಕುಮಾರ್', 'ರಾಜೇಂದ್ರ'],
@@ -1732,8 +1732,8 @@ export const stories: Story[] = [
         order: 1,
       },
       {
-        id: 'rk-q2',
-        storyId: 'dr-rajkumar',
+        id: 'rki-q2',
+        storyId: 'dr-rajkumar-intro',
         type: 'multiple-choice',
         questionText: 'ರಾಜ್‌ಕುಮಾರ್ ಅವರ ಮೊದಲ ನಾಯಕ ಪಾತ್ರದ ಚಿತ್ರ ಯಾವುದು?',
         options: ['ಬೇಡರ ಕಣ್ಣಪ್ಪ', 'ಮಯೂರ', 'ಬಂಗಾರದ ಮನುಷ್ಯ', 'ಶಂಕರ್ ಗುರು'],
@@ -1742,8 +1742,8 @@ export const stories: Story[] = [
         order: 2,
       },
       {
-        id: 'rk-q3',
-        storyId: 'dr-rajkumar',
+        id: 'rki-q3',
+        storyId: 'dr-rajkumar-intro',
         type: 'true-false',
         questionText: 'ರಾಜ್‌ಕುಮಾರ್ ಅವರಿಗೆ ದಾದಾಸಾಹೇಬ್ ಫಾಲ್ಕೆ ಪ್ರಶಸ್ತಿ ಸಿಕ್ಕಿದೆ.',
         options: ['ಹೌದು', 'ಇಲ್ಲ'],
@@ -2315,7 +2315,7 @@ export const stories: Story[] = [
     id: 'helen-keller',
     title: 'ಹೆಲೆನ್ ಕೆಲ್ಲರ್',
     titleEnglish: 'Helen Keller - Triumph Over Darkness',
-    genre: 'world-stories',
+    genre: 'historical-personalities',
     level: 3,
     thumbnailUrl: '/images/helen-keller.jpg',
     thumbnailEmoji: '👩‍🦯',
@@ -2381,7 +2381,7 @@ export const stories: Story[] = [
     id: 'thomas-edison',
     title: 'ಥಾಮಸ್ ಎಡಿಸನ್',
     titleEnglish: 'Thomas Edison - The Wizard of Menlo Park',
-    genre: 'world-stories',
+    genre: 'historical-personalities',
     level: 2,
     thumbnailUrl: '/images/edison.jpg',
     thumbnailEmoji: '💡',
@@ -2447,7 +2447,7 @@ export const stories: Story[] = [
     id: 'anne-frank',
     title: 'ಅನ್ನಿ ಫ್ರಾಂಕ್',
     titleEnglish: 'Anne Frank - Voice of Hope',
-    genre: 'world-stories',
+    genre: 'historical-personalities',
     level: 3,
     thumbnailUrl: '/images/anne-frank.jpg',
     thumbnailEmoji: '📔',
@@ -2513,7 +2513,7 @@ export const stories: Story[] = [
     id: 'neil-armstrong',
     title: 'ನೀಲ್ ಆರ್ಮ್‌ಸ್ಟ್ರಾಂಗ್',
     titleEnglish: 'Neil Armstrong - First Man on the Moon',
-    genre: 'world-stories',
+    genre: 'historical-personalities',
     level: 2,
     thumbnailUrl: '/images/armstrong.jpg',
     thumbnailEmoji: '🌙',
@@ -2579,7 +2579,7 @@ export const stories: Story[] = [
     id: 'malala-yousafzai',
     title: 'ಮಲಾಲಾ ಯೂಸಫ್‌ಜೈ',
     titleEnglish: 'Malala Yousafzai - Voice for Education',
-    genre: 'world-stories',
+    genre: 'historical-personalities',
     level: 3,
     thumbnailUrl: '/images/malala.jpg',
     thumbnailEmoji: '📚',
